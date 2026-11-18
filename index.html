@@ -1,257 +1,497 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Losses spiral faster than gains &mdash; employee well-being under AI-related change</title>
-<meta name="description" content="Eighteen years of Dutch employees: who stays distressed, who recovers, and what the feeling of being replaceable by AI does to well-being five years on. Interactive companion to a longitudinal study of personality profiles and psychological resources under technological change.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employees who felt in 2020 that new technology such as AI or robots could replace them reported lower job and life satisfaction five years later | Matthew J. Monnot</title>
+  <meta name="description" content="In a Dutch panel followed from 2008 to 2025, employees who felt in 2020 that new technology such as AI or robots could replace them reported lower job and life satisfaction in 2025. Among employees moving out of a distressed pattern, those with more optimism or self-esteem had greater odds of moving toward recovery compared with moving toward disengagement, as did those with more meaning in work. Interactive companion to the preprint.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mjmonnot.github.io/wellbeing-spirals/">
+  <meta property="og:title" content="Employees who felt in 2020 that new technology such as AI or robots could replace them reported lower job and life satisfaction five years later">
+  <meta property="og:description" content="Dutch LISS panel, 2008 to 2025. Feeling replaceable in 2020 went with lower job and life satisfaction in 2025. Among employees moving out of a distressed pattern, those with more optimism or self-esteem had greater odds of moving toward recovery compared with moving toward disengagement, as did those with more meaning in work.">
+  <meta property="og:image" content="https://mjmonnot.github.io/wellbeing-spirals/assets/spirals-riclpm.png">
+  <meta property="og:site_name" content="Matthew J. Monnot">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/companion.css">
+  <style>#st-chart text, #rs-chart text, #sp-chart text { font-size: 14px; } #st-chart text.lbl, #rs-chart text.lbl, #sp-chart text.lbl { font-size: 14px; }</style>
 </head>
 <body>
 <main>
 
-<nav class="site-nav" aria-label="Site">
-  <ul>
-    <li><a href="./" aria-current="page">Overview &amp; spiral explorer</a></li>
-    <li><a href="evidence.html">The evidence</a></li>
-    <li><a href="playbook.html">What to watch</a></li>
-    <li><a href="references.html">Key references</a></li>
-  </ul>
-</nav>
+<p class="backlink"><a href="https://mjmonnot.github.io/publications/2026-wellbeing-spirals.html">&larr; Publication page</a> &nbsp;&middot;&nbsp; <a href="https://mjmonnot.github.io/">mjmonnot.github.io</a></p>
 
 <header class="masthead">
-  <p class="kicker">Employee well-being &middot; Research companion</p>
-  <h1>Losses spiral faster than gains. The feeling of being replaceable is what does the damage.</h1>
-  <p class="dek">Eighteen annual waves of Dutch employees (2008&ndash;2025; 72,433 person-waves,
-  16,862 people). Four personality configurations found in U.S. midlife adults reappeared on a
-  different instrument. Employees who in 2020 felt replaceable by AI, or exhausted by
-  technology-paced work, reported lower job and life satisfaction five years later &mdash; and
-  it was their <em>appraisal</em> of replaceability, not their occupation&rsquo;s exposure score,
-  that carried the cost. Among distressed employees, optimism, self-esteem, and work meaning
-  separated recovery from disengagement. Within persons, a rise in distress depleted self-esteem
-  more than an equal gain in self-esteem relieved distress.</p>
+  <p class="kicker">Employee well-being and technological change &middot; Research companion</p>
+  <h1>Employees who felt in 2020 that new technology such as AI or robots could replace them reported lower job and life satisfaction five years later.</h1>
+  <p class="dek">A study of the Dutch LISS panel from 2008 to 2025: 72,433 person-waves (one person answering in one year) from 16,862 people. It asks which technology stressors went with lower well-being later on, and which personal resources went with leaving a distressed personality pattern toward recovery. Every result is an association in survey data. Nothing was assigned or changed by the researcher.</p>
   <div class="masthead-actions">
     <a class="btn primary" href="https://mjmonnot.github.io/assets/pdfs/Monnot_2026_Upward_Downward_Spirals_SSRN_7617538.pdf">Download the preprint PDF</a>
     <a class="btn ghost" href="https://doi.org/10.2139/ssrn.7617538">DOI / SSRN</a>
   </div>
+  <nav class="audience-nav" aria-label="Jump to the part written for you">
+    <span class="lead">Start where it suits you:</span>
+    <a href="#plain">In plain words</a>
+    <a href="#practice">In practice</a>
+    <a href="#writers">For writers</a>
+    <a href="#evidence">The evidence</a>
+    <a href="#specialists">For specialists</a>
+  </nav>
 </header>
+
+<section id="plain" aria-labelledby="s-find">
+  <p class="section-label" id="s-find">Three findings</p>
+  <ol class="headlines" id="headlines">
+    <li>Employees who felt in 2020 that new technology such as AI or robots could replace them were less satisfied with their jobs and lives five years later. Their occupation&rsquo;s AI exposure score showed no link with job satisfaction or distress.</li>
+    <li>Among adults moving out of a distressed personality pattern, those with more optimism and self-esteem had greater odds of a recovery-oriented exit compared with a disengagement-oriented exit. Those with more sense of meaning in their work did too. These are associations in survey data, not tests of an intervention.</li>
+    <li>In yearly surveys of the same people from 2017 to 2025, a rise in distress was followed the next year by a larger drop in self-esteem than an equal rise in self-esteem was followed by a drop in distress. Each person is compared with their own usual level; no program was tested.</li>
+  </ol>
+</section>
 
 <section aria-labelledby="s0">
   <p class="section-label" id="s0">At a glance</p>
   <div class="strip">
-    <div class="stat">
-      <span class="stat-value red">&minus;.31</span>
-      <span class="stat-label">Exhaustion &rarr; life satisfaction</span>
-      <span class="stat-sub">Standardized lagged association, 2020 stressor to 2025 criterion; the broadest of the four technology stressors</span>
-    </div>
-    <div class="stat">
-      <span class="stat-value red">1.6&ndash;1.8&times;</span>
-      <span class="stat-label">Odds of recovery per <em>SD</em> of resource</span>
-      <span class="stat-sub">Optimism, self-esteem, or work meaning among employees leaving the Distressed profile: Resilient rather than Reserved destination</span>
-    </div>
-    <div class="stat">
-      <span class="stat-value red">1.75&times;</span>
-      <span class="stat-label">Loss outweighs gain</span>
-      <span class="stat-sub">Distress &rarr; self-esteem cross-lag (&minus;.14) versus self-esteem &rarr; distress (&minus;.08); likelihood-ratio <em>p</em> &lt; .001</span>
-    </div>
-    <div class="stat">
-      <span class="stat-value red">17% vs. 8%</span>
-      <span class="stat-label">Likely to quit within 12 months</span>
-      <span class="stat-sub">Distressed versus Resilient members, 2023 &mdash; while realized exits by 2025 did not differ (9% vs. 9%)</span>
-    </div>
+    <div class="stat"><span class="stat-value red">72,433</span><span class="stat-label">Person-waves</span><span class="stat-sub">16,862 people in the Dutch LISS panel, 2008 to 2025</span></div>
+    <div class="stat"><span class="stat-value red">&minus;.11</span><span class="stat-label">Felt replaceable in 2020</span><span class="stat-sub">Standardized association with job satisfaction and with life satisfaction in 2025; <em>p</em> &lt; .001 for each</span></div>
+    <div class="stat"><span class="stat-value red">1.78</span><span class="stat-label">Optimism and the way out</span><span class="stat-sub">Odds ratio per SD for moving to Resilient versus Reserved; 674 people leaving the Distressed pattern</span></div>
+    <div class="stat"><span class="stat-value red">17% vs. 8%</span><span class="stat-label">Likely to quit in the next 12 months</span><span class="stat-sub">Distressed versus Resilient members in 2023. Exits from paid work by 2025: 9% vs. 9%</span></div>
   </div>
 </section>
 
-<section aria-labelledby="s1">
-  <p class="section-label" id="s1">1 &middot; Run the spiral</p>
-  <p class="section-intro">The paper estimates how a person&rsquo;s own year-to-year shifts in a
-  psychological resource and in distress feed each other, after removing stable differences
-  between people (a random-intercept cross-lagged panel model). The coefficients below are the
-  published ones. Choose a pair and a disturbance size; the chart traces what those coefficients
-  imply for the years that follow a single one-time change, with everything else at its expected
-  level.</p>
-
-  <div class="calc">
-    <div class="controls">
-      <fieldset>
-        <legend>Resource&ndash;strain pair</legend>
-        <div class="seg" role="group" aria-label="Choose the pair">
-          <button type="button" data-pair="se" aria-pressed="true">Self-esteem &harr; distress</button>
-          <button type="button" data-pair="opt" aria-pressed="false">Optimism &harr; negative affect</button>
-        </div>
-        <p class="control-note" id="pair-note">Rosenberg self-esteem and MHI-5 mental-health distress,
-        annual 2017&ndash;2025, <em>n</em> = 7,513 persons. Loss-primacy asymmetry confirmed by
-        likelihood-ratio test (<em>p</em> &lt; .001).</p>
-      </fieldset>
-
-      <div class="slider-row">
-        <label for="shock">Size of the one-time change</label>
-        <input type="range" id="shock" min="0.5" max="2" step="0.25" value="1">
-        <output id="shock-out">1.00 SD</output>
-      </div>
-      <p class="control-note">In within-person standard deviations. The paper plots 1 <em>SD</em>;
-      the model is linear, so other sizes rescale the curves without changing their shape or the
-      ratio between them.</p>
-
-      <fieldset style="margin-top:18px">
-        <legend>Published coefficients in use</legend>
-        <table style="font-size:14px; border-collapse:collapse" aria-label="Coefficients">
-          <tbody id="coef-table"></tbody>
-        </table>
-      </fieldset>
+<section id="practice" aria-labelledby="s-prac">
+  <p class="section-label" id="s-prac">What this means in practice</p>
+  <div class="brief">
+    <p class="q">The decision</p>
+    <p class="decision">Technology is changing how work is assigned and monitored. The paper names markers an employer can watch, and it places the window for support before people leave.</p>
+    <p class="answer"><strong>Watch how replaceable and how exhausted people feel. Also watch the personal resources that go with recovery.</strong> Employees who felt replaceable or more exhausted in 2020 reported lower job and life satisfaction in 2025. Among employees leaving a distressed pattern, those with more optimism or self-esteem had greater odds of moving to Resilient versus Reserved. More meaning in their work went the same way. Lost work time and quit intent were higher in the distressed pattern while people were still employed, so the paper places the window for resource support well before anyone leaves. Whether supporting these resources improves outcomes is not identified in this study.</p>
+  </div>
+  <div class="cards">
+    <div class="card do">
+      <h3>What was found</h3>
+      <ul>
+        <li>Exhaustion under technology-intensified work had the widest set of links five years later. It went with lower job and life satisfaction, and it was the only stressor linked with lower positive mood.</li>
+        <li>Feeling replaceable went with lower job and life satisfaction. It also went with lower work meaning and less support at work, and with higher distress.</li>
+        <li>Distressed members reported more health-related lost work time and more quit intent than Resilient members, and the same rate of actual exits by 2025.</li>
+      </ul>
     </div>
-
-    <div class="results">
-      <figure class="chart">
-        <svg id="spiral-chart" viewBox="0 0 560 330" role="img" aria-labelledby="chart-title chart-desc">
-          <title id="chart-title">Model-implied displacement after a one-time change</title>
-          <desc id="chart-desc">Two curves over six years. The red curve is the resource after a one-time rise in distress; the blue curve is distress after an equal one-time gain in the resource. The shaded area between them is the loss-primacy asymmetry.</desc>
-        </svg>
-        <figcaption id="chart-cap"></figcaption>
-      </figure>
-
-      <div class="stat-pair">
-        <div class="stat">
-          <span class="stat-value red" id="out-loss-peak">&nbsp;</span>
-          <span class="stat-label" id="out-loss-label">Resource lost, year 1</span>
-          <span class="stat-sub" id="out-loss-cum">&nbsp;</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value blue" id="out-gain-peak">&nbsp;</span>
-          <span class="stat-label" id="out-gain-label">Distress relieved, year 1</span>
-          <span class="stat-sub" id="out-gain-cum">&nbsp;</span>
-        </div>
-      </div>
-
-      <div class="kicker-bar" id="kicker">
-        <p class="kicker-main" id="kicker-main">&nbsp;</p>
-        <p class="kicker-sub" id="kicker-sub">&nbsp;</p>
-      </div>
-      <p class="dollar-note">Within-person associations from an observational panel, not
-      interventional effects. The measurement-error-corrected model in the paper (free observation
-      noise) estimates larger cross-lags for the self-esteem pair (&minus;.22 and &minus;.12) and
-      preserves the asymmetry direction; this explorer uses the primary random-intercept
-      estimates.</p>
+    <div class="card ask">
+      <h3>What to watch, as named in the paper</h3>
+      <ul>
+        <li>How replaceable employees feel, and how exhausted they are, asked of the employees themselves.</li>
+        <li>Optimism and self-worth. Work meaning and support at work.</li>
+        <li>Each technology exposure on its own terms: algorithmic management had narrower links than exhaustion and felt replaceability, and one common occupation score (Frey and Osborne) failed a pre-trend check that the Felten AI exposure score passed.</li>
+      </ul>
+    </div>
+    <div class="card test">
+      <h3>What would sharpen the answer</h3>
+      <ul>
+        <li>Measure exposure to newer generative AI tools, after large language models spread, and repeat the measurement over time.</li>
+        <li>Repeat the search for subgroups on that newer exposure.</li>
+        <li>Test whether supporting these resources improves outcomes, which this study did not estimate.</li>
+      </ul>
     </div>
   </div>
+  <p class="fineprint">The first two cards follow the paper&rsquo;s Results and Implications sections. The third card follows its Future Directions section and its statement that intervention effects were not identified. To discuss a pilot or a measurement plan: <a href="mailto:matt@vocentive.com">matt@vocentive.com</a>.</p>
+</section>
+
+<section id="writers" aria-labelledby="s-writ">
+  <p class="section-label" id="s-writ">For writers and editors</p>
+  <p class="oneline" id="oneline">In a Dutch panel followed from 2008 to 2025, employees who felt in 2020 that new technology such as AI or robots could replace them reported lower job and life satisfaction in 2025. Among employees moving out of a distressed pattern, those with more optimism or self-esteem had greater odds of moving toward recovery compared with moving toward disengagement, as did those with more meaning in work.</p>
+  <p class="fineprint" style="margin-top:8px"><button type="button" class="copy-btn" id="copy-oneline">Copy this sentence</button></p>
+  <dl class="facts">
+    <dt>Paper</dt><dd>&ldquo;Upward and Downward Spirals in Employee Well-Being: Personality Profiles and Psychological Resources Under AI-Related Workplace Change,&rdquo; by Matthew J. Monnot (Vocentive).</dd>
+    <dt>Kind of study</dt><dd>Observational. The same people answered yearly surveys, plus one-off survey modules fielded between 2019 and 2023. Nobody was assigned to a group or given a program.</dd>
+    <dt>Status</dt><dd>Preprint posted on SSRN (2026).</dd>
+    <dt>Data</dt><dd>Existing data from the LISS panel, run by Centerdata (Tilburg University, the Netherlands), used under a signed data-user agreement. The author did not collect the data. The design and analyses were not preregistered.</dd>
+    <dt>Who was studied</dt><dd>Dutch adults in a probability-based household panel: 72,433 person-waves from 16,862 people. The tests linking 2020 stressors to 2025 well-being used paid-employment filters where work criteria are required, with about 787 to 1,406 people per test (Table 3).</dd>
+    <dt>Funding and interests</dt><dd>No external funding and no conflicts of interest declared. The paper discloses that generative AI tools assisted with drafting, editing, and analysis-code review, and that the author verified all content.</dd>
+  </dl>
+  <div class="say-grid">
+    <div class="say yes">
+      <h3>The study supports</h3>
+      <ul>
+        <li>&ldquo;Employees who felt replaceable by AI/robots/algorithms in 2020 reported lower job and life satisfaction in 2025.&rdquo;<span>Standardized association of &minus;.11 for each, <em>p</em> &lt; .001.</span></li>
+        <li>&ldquo;Among employees leaving a distressed pattern, optimism and self-esteem went with moving to the Resilient profile compared with the Reserved profile, as did work meaning.&rdquo;<span>Odds ratio per SD of 1.78 for optimism and 1.62 for self-esteem; work meaning 1.77. Each held up under three checks for profile misclassification.</span></li>
+        <li>&ldquo;Distressed members more often said they were likely to quit, but they did not leave paid work more often by 2025.&rdquo;<span>Distressed 17% vs. Resilient 8% for intent; 9% vs. 9% for exits.</span></li>
+      </ul>
+    </div>
+    <div class="say no">
+      <h3>It does not support</h3>
+      <ul>
+        <li>&ldquo;Feeling replaceable causes lower satisfaction.&rdquo;<span>The paper calls felt displacement an endogenous appraisal, so the associations do not separate stressor effects from selection or reverse causation.</span></li>
+        <li>&ldquo;Optimism or self-esteem training will help distressed employees recover.&rdquo;<span>No program was tested.</span></li>
+        <li>&ldquo;Generative AI harms well-being.&rdquo;<span>The 2020 modules came before large language models spread, and they were fielded during the COVID-19 onset.</span></li>
+        <li>&ldquo;The euro figures show a return on investment.&rdquo;<span>The paper states that its cost figures support no return-on-investment claim.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cite-box">
+    <p id="cite-text">Monnot, M. J. (2026). <em>Upward and downward spirals in employee well-being: Personality profiles and psychological resources under AI-related workplace change</em>. SSRN. https://doi.org/10.2139/ssrn.7617538</p>
+    <button type="button" class="copy-btn" id="copy-cite">Copy citation</button>
+  </div>
+  <p class="fineprint">Questions, or a quote: Matthew J. Monnot, <a href="mailto:matt@vocentive.com">matt@vocentive.com</a>.</p>
+</section>
+
+<section id="evidence" aria-labelledby="s1">
+  <p class="section-label" id="s1">1 &middot; Feeling replaceable and feeling exhausted in 2020 went with lower satisfaction in 2025</p>
+  <p class="section-intro">In 2020, employees answered questions about four technology stressors. In 2025, the same people rated their job and life satisfaction and reported their positive mood. Pick a stressor to see its three published associations. Zero means no link; a negative value means lower well-being in 2025.</p>
+  <div class="calc">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Choose a 2020 stressor" id="st-seg">
+        <button type="button" data-k="disp" aria-pressed="true">Feeling replaceable</button>
+        <button type="button" data-k="exh" aria-pressed="false">Exhaustion</button>
+        <button type="button" data-k="alg" aria-pressed="false">Algorithmic management</button>
+        <button type="button" data-k="tse" aria-pressed="false">Confidence with technology</button>
+      </div>
+      <figure class="chart">
+        <svg id="st-chart" viewBox="0 0 560 200" role="img" aria-labelledby="st-title st-desc">
+          <title id="st-title">Published associations of the selected 2020 stressor with three 2025 outcomes</title>
+          <desc id="st-desc">Bars show standardized associations from Table 3 of the preprint. Red bars are significant at p below .05; grey bars are not.</desc>
+        </svg>
+        <figcaption>Values from Table 3 of the preprint. Red bars are significant (<em>p</em> &lt; .05); grey bars are not. The 95% intervals are drawn in Figure 6, just below.</figcaption>
+      </figure>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="stat">
+        <span class="stat-value red" id="st-value">&nbsp;</span>
+        <span class="stat-label" id="st-label">&nbsp;</span>
+        <span class="stat-sub" id="st-sub">&nbsp;</span>
+      </div>
+      <p class="reading" id="st-reading">&nbsp;</p>
+      <div class="kicker-bar" id="st-bar">
+        <p class="kicker-main" id="st-main">&nbsp;</p>
+        <p class="kicker-sub" id="st-barsub">&nbsp;</p>
+      </div>
+    </div>
+  </div>
+  <p>Feeling replaceable was associated with lower job satisfaction (&minus;.11) and lower life satisfaction (&minus;.11) in 2025, with no link to positive mood (.04). Exhaustion was associated with lower job satisfaction (&minus;.22) and lower life satisfaction (&minus;.31). It was also associated with lower positive mood (&minus;.20). The paper tested 16 paths, counting a second, 4-point job-satisfaction item that the chart above leaves out. Ten were significant, and all ten held after a correction for testing many paths at once.</p>
+  <figure class="paper-figure">
+    <img src="assets/stressors-forest.png" alt="Figure 6 of the preprint: three panels of dots with horizontal bars, one panel per 2025 outcome, with one row for each of the four 2020 stressors." width="2669" height="930" loading="lazy">
+    <figcaption><strong>Figure 6. How to read it.</strong> Each dot is one published association between a 2020 stressor (rows) and a 2025 outcome (panels). The horizontal bar is its 95% confidence interval. Dots left of the dashed zero line mean lower well-being in 2025. Filled dots are significant at <em>p</em> &lt; .05 and open dots are not. Read down the positive affect panel: exhaustion is the only stressor with a filled dot below zero there.</figcaption>
+  </figure>
 </section>
 
 <section aria-labelledby="s2">
-  <p class="section-label" id="s2">2 &middot; Which way out of distress?</p>
-  <p class="section-intro">About one employee in six sat in the Distressed configuration at any
-  wave (high neuroticism with preserved agreeableness). Over a decade, most moved. The question
-  the paper asks is not whether they left but <em>where they went</em>: toward the Resilient
-  profile (recovery) or toward the Reserved profile (withdrawal with lower engagement). Each
-  resource below was tested in its own model among employees leaving Distressed.</p>
-
-  <div class="odds">
+  <p class="section-label" id="s2">2 &middot; On the way out of distress, more resources went with recovery</p>
+  <p class="section-intro">The paper found four personality patterns. Distressed made up 16.6% of person-waves. For people leaving the Distressed pattern, the paper asks where they went: to Resilient (recovery) or to Reserved (disengagement). Moves to the fourth pattern, Antagonistic, are not part of this contrast. Each resource was tested in its own model. Pick a resource.</p>
+  <div class="calc">
     <div class="controls">
-      <label for="res" style="display:block;font-weight:700;margin-bottom:6px">Resource at the point of exit</label>
-      <select id="res"></select>
-      <div class="slider-row">
-        <label for="z">Standing relative to other Distressed leavers</label>
-        <input type="range" id="z" min="-2" max="2" step="0.5" value="1">
-        <output id="z-out">+1.0 SD</output>
+      <div class="seg" role="group" aria-label="Choose a resource" id="rs-seg">
+        <button type="button" data-k="opt" aria-pressed="true">Optimism</button>
+        <button type="button" data-k="se" aria-pressed="false">Self-esteem</button>
+        <button type="button" data-k="wm" aria-pressed="false">Work meaning</button>
+        <button type="button" data-k="rel" aria-pressed="false">Support at work</button>
+        <button type="button" data-k="pc" aria-pressed="false">PsyCap</button>
       </div>
-      <p class="control-note" id="res-note"></p>
+      <figure class="chart">
+        <svg id="rs-chart" viewBox="0 0 560 220" role="img" aria-labelledby="rs-title rs-desc">
+          <title id="rs-title">Published odds ratios for the selected resource</title>
+          <desc id="rs-desc">Three published estimates on a log scale with a reference line at 1. Values above 1 point toward recovery.</desc>
+        </svg>
+        <figcaption>Odds ratios from Table 4 of the preprint, on a log scale. &ldquo;Check: pseudo-class&rdquo; is the median and 95% interval over 200 draws of pattern membership; &ldquo;Sequence model&rdquo; uses the whole panel. The line at 1 means no difference between the two destinations. The main estimate&rsquo;s interval is drawn in Figure 7, just below; the two checks show their published 95% intervals.</figcaption>
+      </figure>
     </div>
-    <div class="results">
-      <p class="odds-sentence" id="odds-sentence"></p>
+    <div class="results" aria-live="polite">
       <div class="stat">
-        <span class="stat-value red" id="odds-mult">&nbsp;</span>
-        <span class="stat-label">odds multiplier, recovery vs. disengagement</span>
-        <span class="stat-sub" id="odds-sub">&nbsp;</span>
+        <span class="stat-value red" id="rs-value">&nbsp;</span>
+        <span class="stat-label" id="rs-label">&nbsp;</span>
+        <span class="stat-sub" id="rs-sub">&nbsp;</span>
       </div>
-      <p class="dollar-note">Odds ratios per <em>SD</em> from single-resource logistic models of
-      pooled unique Distressed leavers (modal assignment at entropy = .537). Resources were not
-      modeled jointly, so the slider works one resource at a time; multiplying across resources
-      is not supported by the paper. See <a href="evidence.html#e3">the evidence</a> for the
-      classification-error sensitivities behind each verdict.</p>
+      <p class="reading" id="rs-reading">&nbsp;</p>
+      <div class="kicker-bar" id="rs-bar">
+        <p class="kicker-main" id="rs-main">&nbsp;</p>
+        <p class="kicker-sub" id="rs-barsub">&nbsp;</p>
+      </div>
+      <p class="dollar-note" id="rs-note">&nbsp;</p>
     </div>
   </div>
+  <p>Per standard deviation, optimism (odds ratio 1.78) and self-esteem (1.62) were associated with greater odds of moving to Resilient versus Reserved. Work meaning (1.77) was too. All three held up when the paper allowed for uncertainty in who belongs to which pattern. Support at work (1.34) depended on how that uncertainty was handled. PsyCap was measured for only 44 leavers and was not supported.</p>
+  <figure class="paper-figure">
+    <img src="assets/destination-odds.png" alt="Figure 7 of the preprint: five rows of dots with horizontal bars on a log scale, one per resource, with a dashed reference line at 1." width="1953" height="870" loading="lazy">
+    <figcaption><strong>Figure 7. How to read it.</strong> Each row is one resource, tested in its own model among people leaving the Distressed pattern. The dot is the odds ratio per standard deviation for landing in Resilient versus Reserved, and the bar is its 95% confidence interval on a log scale. The dashed line at 1 means no difference. A bar that stays to the right of 1 points toward recovery. Filled dots are significant; PsyCap&rsquo;s open dot and wide bar reflect its 44 leavers.</figcaption>
+  </figure>
 </section>
 
 <section aria-labelledby="s3">
-  <p class="section-label" id="s3">3 &middot; What the study found, in order</p>
+  <p class="section-label" id="s3">3 &middot; For self-esteem and distress, losses ran deeper than gains</p>
+  <p class="section-intro">Here each person is compared with their own usual level. For each pair, the paper reports two next-year paths: from the strain to the resource, and from the resource to the strain. Pick a pair.</p>
+  <div class="calc">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Choose a resource and strain pair" id="sp-seg">
+        <button type="button" data-k="se" aria-pressed="true">Self-esteem and distress</button>
+        <button type="button" data-k="opt" aria-pressed="false">Optimism and negative mood</button>
+      </div>
+      <figure class="chart">
+        <svg id="sp-chart" viewBox="0 0 560 190" role="img" aria-labelledby="sp-title sp-desc">
+          <title id="sp-title">Published loss and gain paths for the selected pair</title>
+          <desc id="sp-desc">Two bars: the loss path from strain to the resource, and the gain path from the resource to strain. Both coefficients are negative; bar length shows their size.</desc>
+        </svg>
+        <figcaption>Values from the random-intercept cross-lagged panel model (Figure 8, Panel A). Both paths are negative; bar length shows their size.</figcaption>
+      </figure>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="stat">
+        <span class="stat-value red" id="sp-value">&nbsp;</span>
+        <span class="stat-label" id="sp-label">&nbsp;</span>
+        <span class="stat-sub" id="sp-sub">&nbsp;</span>
+      </div>
+      <p class="reading" id="sp-reading">&nbsp;</p>
+      <div class="kicker-bar" id="sp-bar">
+        <p class="kicker-main" id="sp-main">&nbsp;</p>
+        <p class="kicker-sub" id="sp-barsub">&nbsp;</p>
+      </div>
+    </div>
+  </div>
+  <p>For self-esteem and distress, the path from distress to next-year self-esteem (&minus;.14) was larger than the path from self-esteem to next-year distress (&minus;.08), and a test of equal paths gave <em>p</em> &lt; .001. For optimism and negative mood, both paths were present (&minus;.06 and &minus;.05) and the test found no difference (<em>p</em> = .335).</p>
+  <figure class="paper-figure">
+    <img src="assets/spirals-riclpm.png" alt="Figure 8 of the preprint: Panel A shows path diagrams for self-esteem with distress and optimism with negative affect; Panel B shows curves over five years after a one-time change." width="3364" height="1347" loading="lazy">
+    <figcaption><strong>Figure 8. How to read it.</strong> In Panel A, read the diagonal arrows. Red arrows run from distress (or negative mood) one year to the resource the next year. Blue arrows run from the resource to distress. For self-esteem and distress, the red path (&minus;0.14) is larger than the blue (&minus;0.08). For optimism and negative mood, the two are close (&minus;0.06 and &minus;0.05). Panel B follows the self-esteem pair for five years after a one-time change of one standard deviation. The red curve (self-esteem after a rise in distress) sits above the blue curve (distress after a gain in self-esteem), and the shaded gap is the asymmetry. Dashed curves come from a model that separates measurement error and show larger effects in both directions.</figcaption>
+  </figure>
+</section>
+
+<section aria-labelledby="s4">
+  <p class="section-label" id="s4">4 &middot; Costs showed up before anyone left</p>
+  <p class="section-intro">The paper compared employees in the Distressed and Resilient patterns on work outcomes. Quit intent was asked in 2023; exits from paid work were counted from 2023 to 2025.</p>
+  <h2>17% of Distressed members said they were likely or very likely to quit in the next 12 months, against 8% of Resilient members.</h2>
+  <p class="section-intro">By 2025, exits from paid work were the same in both groups: 9% of Distressed and 9% of Resilient members.</p>
+  <p class="fineprint">How to read these shares. Both compare Distressed with Resilient members. Each person&rsquo;s group is their most likely pattern (modal assignment). The two shares come from different samples. Quit intent comes from the 2023 module (<em>n</em> = 2,248, 361 Distressed), and the quit-intent difference was significant (<em>p</em> &lt; .001). Exits come from people followed from 2023 to 2025 (<em>n</em> = 2,213, 359 Distressed), with no difference (<em>p</em> = .937). The paper reports no interval for these shares. Percentages are rounded as published.</p>
+  <p>Distressed members also reported 65 more hours of health-related lost work time per year than Resilient members (<em>p</em> = .020) and rated their promotion prospects as poorer. They reported more self-rated effort than every other pattern (74.5% vs. 65.9%, <em>p</em> &lt; .001). The paper reads this as a burden of lost time and intent to leave. Actual turnover did not differ, and self-rated effort was higher.</p>
+</section>
+
+<section aria-labelledby="s5">
+  <p class="section-label" id="s5">5 &middot; What the study found, in order</p>
   <ul class="todo">
-    <li><strong>The four profiles travel.</strong> Distressed, Antagonistic, Reserved, and
-    Resilient, first recovered in U.S. midlife adults on the MIDI inventory, re-emerged on the
-    IPIP-50 in a Dutch working-age panel (Tucker congruence .96 after Procrustes rotation). The
-    Antagonistic and Resilient anchors replicated inside independently recruited entry cohorts;
-    Distressed is a partial shape match recoverable only in the pooled model.</li>
-    <li><strong>Perceived replaceability and exhaustion carried forward five years.</strong>
-    Displacement risk in 2020 predicted lower job satisfaction (&beta; = &minus;.11) and life
-    satisfaction (&minus;.11) in 2025. Exhaustion predicted all three criteria (&minus;.22,
-    &minus;.31, and &minus;.20 on positive affect). Algorithmic management reached only life
-    satisfaction; technology self-efficacy ran the other way (&beta;s &asymp; .10). Ten of 16
-    paths were significant and all survived false-discovery control.</li>
-    <li><strong>Distressed membership did not amplify the stressors.</strong> The a priori
-    moderation hypothesis was not supported. Exploratory slopes were steepest among Antagonistic
-    members, which is a description, not a rescue.</li>
-    <li><strong>Resources steered the exit.</strong> Optimism (OR 1.78), self-esteem (1.62), and
-    work meaning (1.77) per <em>SD</em> predicted recovery over disengagement and held up under
-    soft-weighted, pseudo-class, and Firth sensitivities, and under direct classification-error
-    correction in a latent annual Markov model. Workplace support was frame-sensitive; PsyCap was
-    underpowered (<em>n</em> = 44).</li>
-    <li><strong>Losses outran gains within persons.</strong> Lagged distress depleted self-esteem
-    (&minus;.14) more than lagged self-esteem relieved distress (&minus;.08), and the asymmetry
-    survived a likelihood-ratio test. The optimism&ndash;negative affect pair showed reciprocal
-    paths but no reliable asymmetry.</li>
-    <li><strong>Appraisal, not occupation title.</strong> Perceived displacement related to lower
-    work meaning, support, and job satisfaction and higher distress. Occupation-level AI exposure
-    (Felten AIOE) was null on all but one small path, and Frey&ndash;Osborne automatability failed
-    a pre-trend falsification check, pointing to occupational selection rather than
-    disruption.</li>
-    <li><strong>Costs surfaced before anyone left.</strong> Distressed members reported about 65
-    more lost work hours a year than Resilient members and twice the quit-intent rate, yet
-    realized exits by 2025 did not differ and Distressed members reported <em>more</em>
-    self-rated effort. Euro translations were partly compositional under a double/debiased
-    machine-learning check.</li>
+    <li><strong>The four patterns found in U.S. midlife adults appeared again in Dutch adults.</strong> The match was close overall (mean domain <em>r</em> = .91; Tucker congruence = .96). Antagonistic and Resilient appeared again in each group of panel entrants; Distressed was a partial shape match (<em>r</em> = .69) found only in the pooled model.</li>
+    <li><strong>Feeling replaceable and exhaustion in 2020 went with lower satisfaction in 2025.</strong> Feeling replaceable: &minus;.11 for job satisfaction and &minus;.11 for life satisfaction. Exhaustion: &minus;.22 for job satisfaction and &minus;.31 for life satisfaction, plus &minus;.20 for positive mood. Algorithmic management went only with lower life satisfaction (&minus;.10). Confidence with technology went with higher job and life satisfaction (about .10).</li>
+    <li><strong>The Distressed pattern did not amplify these links.</strong> The planned test of stronger links among Distressed members was not supported. Exploratory slopes were steepest among Antagonistic members.</li>
+    <li><strong>Resources went with recovery for people leaving the Distressed pattern.</strong> Optimism (1.78) and self-esteem (1.62) held up under three checks for profile misclassification and under a model that corrects for misclassification directly. So did work meaning (1.77). Support at work (1.34) was sensitive to the method. PsyCap had 44 leavers and was not supported.</li>
+    <li><strong>For self-esteem and distress, loss paths were larger than gain paths.</strong> Distress to later self-esteem (&minus;.14) exceeded self-esteem to later distress (&minus;.08), <em>p</em> &lt; .001 for the difference. Optimism and negative mood showed paths in both directions with no asymmetry.</li>
+    <li><strong>Felt replaceability went with worse psychosocial outcomes. Occupation-level AI exposure scores mostly showed no link.</strong> Feeling replaceable went with lower work meaning (&minus;.07) and lower support at work (&minus;.08). It also went with lower job satisfaction (&minus;.11) and higher distress (.16). The occupation-level AI exposure score showed no link with support or job satisfaction, and none with distress. Its one small link was with work meaning (&minus;.07), which the paper treats as suggestive.</li>
+    <li><strong>Lost time and quit intent were higher in the Distressed pattern; exits were not.</strong> Plus 65 hours of lost work time per year and 17% vs. 8% quit intent against Resilient members; 9% vs. 9% exits by 2025. In a machine-learning check with flexible adjustment for age and sex and for weekly hours and wage, the quit-intent difference held and the euro value of lost time was no longer significant. This hypothesis was formulated after the analysis plan and is reported as exploratory.</li>
   </ul>
+</section>
+
+<section aria-labelledby="s6">
+  <p class="section-label" id="s6">6 &middot; The paper&rsquo;s other figures, with a reading guide</p>
+  <figure class="paper-figure">
+    <img src="assets/design-timeline.png" alt="Figure 1 of the preprint: timeline from 2008 to 2025. It shows the yearly personality waves and the one-off survey modules. It also marks the occupational AI exposure merge from 2020 and an arrow from 2020 to 2025." width="2571" height="912" loading="lazy">
+    <figcaption><strong>Figure 1. How to read it.</strong> Time runs left to right, 2008 to 2025. Filled circles are the personality waves used; open circles are years left out because few people completed the personality items. Diamonds are one-off surveys. PsyCap was asked in 2019 and work meaning in 2023; the robotization and technostress modules came in 2020. The shaded band marks 2020, which was also the COVID-19 onset and came before large language models spread. The red arrow is the five-year gap the stressor tests use. The orange line marks the years with occupation-level AI exposure scores, from 2020 on.</figcaption>
+  </figure>
+  <figure class="paper-figure">
+    <img src="assets/profiles-threepanel.png" alt="Figure 3 of the preprint: Panel A, line chart of the four profiles on five traits; Panel B, ribbon chart of profile membership at four time points from 2008 to 2025; Panel C, dot chart of profile means on resources and well-being." width="2559" height="2979" loading="lazy">
+    <figcaption><strong>Figure 3. How to read it.</strong> Panel A: each line is one pattern&rsquo;s average on the five traits, in standard units where 0 is the sample average. Resilient is low in neuroticism and high on the other four traits. Distressed combines high neuroticism with high agreeableness. Antagonistic is lowest in agreeableness. Reserved sits near average. Panel B: membership at four time points from 2008 to 2025 (2008 and 2019, then 2020 and 2025) for the 1,347 people with all four; ribbons show movement between patterns. Panel C: each pattern&rsquo;s position on the resources and well-being measures, adjusted for age and sex and put on a common scale. Points further right are higher.</figcaption>
+  </figure>
+  <figure class="paper-figure">
+    <img src="assets/transition-heatmaps.png" alt="Figure 4 of the preprint: three four-by-four grids of probabilities, one for each period of survey pairs from 2008 to 2025." width="2485" height="932" loading="lazy">
+    <figcaption><strong>Figure 4. How to read it.</strong> Read each grid along a row. The row is a person&rsquo;s pattern at one survey; the cells give the share found in each pattern at the next survey. The diagonal is the share who stayed. Left: survey pairs from 2008 to 2019, one to three years apart. Middle: 2019 to 2020. Right: yearly pairs from 2020 on. The left diagonal is not directly comparable with the other two because its gaps are longer. The paper cautions that short-gap movement mostly reflects uncertainty in assigning people to patterns, and that real change between patterns plays out over longer spans.</figcaption>
+  </figure>
+  <figure class="paper-figure">
+    <img src="assets/trajectories.png" alt="Figure 9 of the preprint: two line charts of yearly means by profile from 2008 to 2025, life satisfaction on the left and mental-health distress on the right, with a dashed line at 2020." width="2379" height="1168" loading="lazy">
+    <figcaption><strong>Figure 9. How to read it.</strong> Yearly averages by pattern, with 95% confidence bands. Left: life satisfaction on a 1 to 7 scale. Right: mental-health distress. The dashed red line marks 2020. Resilient sits highest on life satisfaction and lowest on distress in every year shown. The paper&rsquo;s formal check found no jump in distress at 2020.</figcaption>
+  </figure>
+</section>
+
+<section id="specialists" aria-labelledby="s-spec">
+  <p class="section-label" id="s-spec">For specialists</p>
+  <p class="section-intro">The study design and the main reported estimates in one place. Sources are the preprint&rsquo;s Method and Results, with Tables 1 to 6 and Supplemental Tables S1 to S3.</p>
+  <table class="spec">
+    <tbody>
+      <tr><th scope="row">Design</th><td>LISS panel (Centerdata, Tilburg University), probability-based Dutch household panel. Core Personality study (IPIP-50) in primary waves 2008 to 2025, excluding low-completion years; annual Work and Health cores; one-off modules: PsyCap (Module 294, 2019), robotization (Module 232, 2020), technostress (Module 292, 2020), work meaning (Module 350, 2023). Not preregistered.</td></tr>
+      <tr><th scope="row">Sample</th><td><em>N</em> = 72,433 person-waves (16,862 persons) after an intraindividual response variability screen (below 0.25 excluded). Of 14,003 analysis persons entering by 2020, 30.6% contributed Personality data again in 2023 to 2025. Baseline selectivity modest (|<em>d</em>| &le; 0.18).</td></tr>
+      <tr><th scope="row">Profiles</th><td>Measurement-invariant stacked diagonal Gaussian mixture, 80 random starts, <em>k</em> = 4 retained on multi-criterion grounds; entropy = .537. Modal shares: Distressed 16.6%, Antagonistic 28.8%, Reserved 36.3%, Resilient 18.3%. Mplus 8.8 cross-check: class means <em>r</em>s &ge; .999, entropy .541.</td></tr>
+      <tr><th scope="row">Hypothesis 1</th><td>Domain linking: neuroticism .78, extraversion .93, openness .92, agreeableness .99, conscientiousness .94 (mean <em>r</em> = .91). Procrustes Tucker &phi; = .96, disparity = .09. Shape <em>r</em>: Antagonistic .99, Resilient .96, Reserved .74, Distressed .69. Supported.</td></tr>
+      <tr><th scope="row">Hypothesis 2</th><td>Standardized OLS, HC3 SEs, demographic covariates; 2020 stressors to 2025 outcomes. Displacement risk: job satisfaction &minus;.11 (<em>n</em> = 918), SWLS &minus;.11 (<em>n</em> = 1,131), PA .04. Exhaustion: &minus;.22, &minus;.31, &minus;.20. Algorithmic management: &minus;.03, &minus;.10, .03. Technology self-efficacy: .10, .10, &minus;.03. 10 of 16 paths significant (the 16 include the alternate 4-point job-satisfaction column of Table 3); all 10 survive Benjamini-Hochberg control. Partially supported.</td></tr>
+      <tr><th scope="row">Hypothesis 3</th><td>Distressed-amplification moderation not supported. Exploratory stratified slope, displacement to job satisfaction: Antagonistic &minus;.25, Resilient &minus;.08 (Table S1).</td></tr>
+      <tr><th scope="row">Validity check</th><td>Resources (optimism, self-esteem, work meaning, relatedness) positively associated with the outcomes (job satisfaction, SWLS, PA): &beta;s typically .12 to .53; 18 of 19 paths; Table S2.</td></tr>
+      <tr><th scope="row">Hypothesis 4</th><td>Distressed leavers, Resilient vs. Reserved, OR per SD. Optimism 1.78 (<em>n</em> = 674), self-esteem 1.62 (797), work meaning 1.77 (323), all <em>p</em> &lt; .001; relatedness 1.34 (<em>p</em> = .012, 332); PsyCap 1.41 (<em>p</em> = .29, 44). Sequence-based three-step latent Markov ORs: optimism 2.40 [1.88, 3.13], self-esteem 3.72 [2.62, 5.55], work meaning 1.68 [1.14, 2.63], relatedness 1.64 [1.26, 2.15], PsyCap 1.61 [0.59, 4.14]. Partially supported.</td></tr>
+      <tr><th scope="row">Hypothesis 5</th><td>Person-mean-centered lags: self-esteem to MHI-5 &minus;.03, MHI-5 to self-esteem &minus;.12, optimism to NA &minus;.06, NA to optimism &minus;.02 (all <em>p</em> &lt; .001). Bootstrap asymmetry &delta; = &minus;.050 [&minus;.071, &minus;.030] and &minus;.022 [&minus;.040, &minus;.000]. RI-CLPM (Kalman-filter FIML, 2017 to 2025): &minus;.14 and &minus;.08, <em>n</em> = 7,513, asymmetry LR <em>p</em> &lt; .001; optimism pair &minus;.06 and &minus;.05, <em>n</em> = 7,470, LR <em>p</em> = .335. Free-noise latent AR: &minus;.22 and &minus;.12 (<em>p</em> = .080 for asymmetry). Supported.</td></tr>
+      <tr><th scope="row">Hypothesis 6</th><td>Displacement risk: work meaning &minus;.07 (<em>p</em> = .025), relatedness &minus;.08 (<em>p</em> = .028), job satisfaction &minus;.11 (<em>p</em> = .002), MHI-5 .16 (<em>p</em> &lt; .001). AIOE null except work meaning &minus;.07 (<em>p</em> = .044, suggestive). Piecewise growth: no 2020 distress step (0.02, <em>p</em> = .059); Frey and Osborne failed the pre-trend check (<em>p</em> &lt; .001). None of 18 resource-by-exposure interactions survived FDR control. Partially supported.</td></tr>
+      <tr><th scope="row">Hypothesis 7</th><td>Exploratory (formulated after the analysis plan). Distressed vs. Resilient: lost productive time +65 hr per year (<em>p</em> = .020); absentee days per month +0.60 (<em>p</em> = .011); human-capital LPT +&euro;999 per year (<em>p</em> = .085); friction-cost lost productive time valued in euros +&euro;963 (<em>p</em> = .020); quit likely 17% vs. 8% (<em>p</em> &lt; .001); exits 9% vs. 9% (<em>p</em> = .937). Effort, Distressed vs. every other pattern: 74.5% vs. 65.9% (<em>p</em> &lt; .001). In a double/debiased machine learning check, the partialled Distressed association was +.05 for quit intent (<em>p</em> = .037) and +&euro;405 for lost productive time (<em>p</em> = .35). Partially supported.</td></tr>
+      <tr><th scope="row">Materials</th><td>Respondent-level microdata are not redistributed; registered researchers may request them from the LISS Data Archive. Analysis scripts that produce aggregate tables are maintained in the project repository. Supplemental Tables S1 to S3 and Figure S1 are in the preprint PDF.</td></tr>
+    </tbody>
+  </table>
 </section>
 
 <details class="model-notes">
-  <summary>Design, data, and what this site does not claim</summary>
+  <summary>What this site does and does not show</summary>
   <ul>
-    <li>LISS panel (Centerdata, Tilburg University), probability-based Dutch household panel.
-    Secondary analysis of de-identified archive data under a signed data-user agreement. No
-    respondent-level data are hosted here; every number on this site is a published aggregate.</li>
-    <li>Profiles: measurement-invariant stacked Gaussian mixture on the IPIP-50 Big Five,
-    <em>k</em> = 4 retained on multi-criterion grounds (entropy = .537; Mplus 8.8 cross-check,
-    class means <em>r</em> &ge; .999). Modal shares: Distressed 16.6%, Antagonistic 28.8%,
-    Reserved 36.3%, Resilient 18.3%.</li>
-    <li>2020 technology modules (robotization, technostress) are single-shot, fielded during the
-    COVID-19 onset, and predate large-language-model diffusion. They measure appraised
-    replaceability, machine pacing, digital monitoring, and exhaustion &mdash; not generative-AI
-    use.</li>
-    <li>Stressor &rarr; 2025 models are lagged associations with demographic covariates and HC3
-    standard errors; they establish temporal precedence of measurement, not causation, and do
-    not adjust for baseline criterion levels.</li>
-    <li>Attrition: 30.6% of pre-2020 entrants observed again in 2023&ndash;2025; baseline
-    selectivity modest (|<em>d</em>| &le; 0.18), favoring healthier remainers.</li>
-    <li>No intervention is evaluated. The study identifies markers that covary with well-being and
-    with recovery-oriented exits; whether changing them changes outcomes is not tested.</li>
+    <li>No respondent-level data are hosted here. Every estimate and interval on this page is a published aggregate from the preprint, and so is every share and sample size. Nothing is estimated in the browser.</li>
+    <li>Section 4 gives quit intent and exits as the published percentages. An &ldquo;of every 100&rdquo; picture of them was left out because the paper reports no interval ends for these shares.</li>
+    <li>The 2020 technology modules were asked once, during the COVID-19 onset and before large language models spread. They measure felt replaceability and exhaustion, plus machine pacing and digital monitoring. They do not measure generative AI use.</li>
+    <li>The 2020 to 2025 links adjust for demographics and not for earlier levels of the outcome. They show that the stressor was measured first; they do not show cause.</li>
+    <li>No intervention is evaluated. The study identifies markers that go with well-being and with recovery-oriented exits; whether changing them changes outcomes was not tested.</li>
   </ul>
 </details>
 
-
 <section aria-labelledby="tools-used">
   <p class="section-label" id="tools-used">Tools used</p>
-  <p>Mplus 8.8 (mixture / LTA); Python; HTML, CSS, and JavaScript.</p>
+  <p>Analyses: Mplus 8.8 and Python, as reported in the preprint.</p>
 </section>
 
 <footer>
-  <p>Monnot, M. J. (2026). <em>Upward and downward spirals in employee well-being: Personality
-  profiles and psychological resources under AI-related workplace change</em>. SSRN preprint.
-  <a href="https://doi.org/10.2139/ssrn.7617538">https://doi.org/10.2139/ssrn.7617538</a>
-  &middot; <a href="https://mjmonnot.github.io/assets/pdfs/Monnot_2026_Upward_Downward_Spirals_SSRN_7617538.pdf">PDF</a></p>
-  <p>Companion to the MIDUS study: Monnot, M. J. (2026). <em>Afloat or adrift</em>. PsyArXiv.
-  <a href="https://doi.org/10.31234/osf.io/9r6hd_v1">https://doi.org/10.31234/osf.io/9r6hd_v1</a></p>
-  <p><a href="https://mjmonnot.github.io/">mjmonnot.github.io</a> &middot;
-  Contact: matt@vocentive.com</p>
+  <p>Monnot, M. J. (2026). <em>Upward and downward spirals in employee well-being: Personality profiles and psychological resources under AI-related workplace change</em>. SSRN. <a href="https://doi.org/10.2139/ssrn.7617538">https://doi.org/10.2139/ssrn.7617538</a> &middot; <a href="https://mjmonnot.github.io/assets/pdfs/Monnot_2026_Upward_Downward_Spirals_SSRN_7617538.pdf">PDF</a></p>
+  <p>Related preprint: Monnot, M. J. (2026). <em>Afloat or adrift: A longitudinal study of latent personality profiles and future-of-work skills across midlife</em> [Preprint]. PsyArXiv. <a href="https://doi.org/10.31234/osf.io/9r6hd_v1">https://doi.org/10.31234/osf.io/9r6hd_v1</a></p>
+  <p><a href="https://mjmonnot.github.io/">mjmonnot.github.io</a> &middot; Contact: matt@vocentive.com</p>
 </footer>
 
 </main>
-<script src="app.js"></script>
+<script src="assets/companion.js"></script>
+<script>
+(function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  function el(n, a, t) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
+  function clear(svg) { Array.prototype.slice.call(svg.childNodes).forEach(function (n) { if (n.nodeName !== "title" && n.nodeName !== "desc") svg.removeChild(n); }); }
+  function fmt(v, d) { var a = Math.abs(v).toFixed(d == null ? 2 : d); if (a.charAt(0) === "0" && d !== 0 && Math.abs(v) < 1) a = a.slice(1); return (v < 0 ? "\u2212" : "") + a; }
+  function seg(id, render) {
+    var bs = document.querySelectorAll("#" + id + " button");
+    Array.prototype.forEach.call(bs, function (b) {
+      b.addEventListener("click", function () {
+        Array.prototype.forEach.call(bs, function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        render(b.getAttribute("data-k"));
+      });
+    });
+  }
+  function fill(prefix, o) {
+    var v = document.getElementById(prefix + "-value");
+    v.textContent = o.value; v.className = "stat-value " + (o.muted ? "ink" : "red");
+    document.getElementById(prefix + "-label").innerHTML = o.label;
+    document.getElementById(prefix + "-sub").innerHTML = o.sub;
+    document.getElementById(prefix + "-reading").innerHTML = o.reading;
+    document.getElementById(prefix + "-bar").className = "kicker-bar" + (o.muted ? " muted" : "");
+    document.getElementById(prefix + "-main").innerHTML = o.main;
+    document.getElementById(prefix + "-barsub").innerHTML = o.barsub;
+    var n = document.getElementById(prefix + "-note"); if (n) n.innerHTML = o.note || "";
+  }
+
+  /* 1 . Table 3: 2020 stressors and 2025 outcomes (standardized betas; * = p < .05). */
+  var OUT = ["Job satisfaction", "Life satisfaction", "Positive mood"];
+  var ST = {
+    disp: { name: "Feeling replaceable", b: [-0.11, -0.11, 0.04], sig: [1, 1, 0], value: "\u2212.11", label: "Feeling replaceable in 2020",
+      sub: "Job satisfaction (<em>n</em> = 918) and life satisfaction (<em>n</em> = 1,131) in 2025; <em>p</em> &lt; .001 for each",
+      reading: "Employees who felt in 2020 that their occupation could be performed by new technologies (AI/robots/algorithms) reported lower job and life satisfaction five years later. Positive mood showed no link.",
+      main: "Lower job and life satisfaction five years later.", barsub: "An association measured over time. The paper calls felt displacement an endogenous appraisal, so the association does not separate stressor effects from selection or reverse causation." },
+    exh: { name: "Exhaustion", b: [-0.22, -0.31, -0.20], sig: [1, 1, 1], value: "\u2212.31", label: "Exhaustion under technology-intensified work",
+      sub: "Largest of its three associations: life satisfaction in 2025; all three <em>p</em> &lt; .001",
+      reading: "Employees who said in 2020 that their work had become more mentally exhausting reported lower job and life satisfaction in 2025. They also reported lower positive mood, and exhaustion was the only stressor linked with it.",
+      main: "Linked with all three outcomes.", barsub: "The widest pattern of the four stressors." },
+    alg: { name: "Algorithmic management", b: [-0.03, -0.10, 0.03], sig: [0, 1, 0], value: "\u2212.10", label: "Algorithmic management",
+      sub: "Life satisfaction in 2025, <em>p</em> &lt; .001; job satisfaction and positive mood not significant",
+      reading: "Algorithmic management went with lower life satisfaction in 2025, with no link to job satisfaction or positive mood. Its indicators included machine- or manager-paced work and digital output registration.",
+      main: "One link, with life satisfaction.", barsub: "Narrower than exhaustion or feeling replaceable." },
+    tse: { name: "Confidence with technology", b: [0.10, 0.10, -0.03], sig: [1, 1, 0], value: ".10", label: "Confidence with new technology",
+      sub: "Job and life satisfaction in 2025 (about .10 each); positive mood not significant",
+      reading: "Employees who felt well able to work with the new technologies their occupation required reported somewhat higher job and life satisfaction in 2025.",
+      main: "Higher job and life satisfaction.", barsub: "The one stressor-module measure that went with better outcomes." }
+  };
+  var stSvg = document.getElementById("st-chart");
+  function drawSt(k) {
+    var s = ST[k]; clear(stSvg);
+    var L = 150, R = 30, W = 560, lo = -0.35, hi = 0.15;
+    var x = function (v) { return L + (W - L - R) * (v - lo) / (hi - lo); };
+    [-0.3, -0.2, -0.1, 0, 0.1].forEach(function (t) {
+      stSvg.appendChild(el("line", { x1: x(t), x2: x(t), y1: 20, y2: 160, "class": t === 0 ? "zero" : "grid" }));
+      stSvg.appendChild(el("text", { x: x(t), y: 178, "text-anchor": "middle" }, fmt(t, 1)));
+    });
+    s.b.forEach(function (b, i) {
+      var y = 30 + i * 44;
+      stSvg.appendChild(el("text", { x: 10, y: y + 18, "class": "lbl" }, OUT[i]));
+      stSvg.appendChild(el("rect", { x: Math.min(x(0), x(b)), y: y + 4, width: Math.abs(x(b) - x(0)), height: 22, fill: s.sig[i] ? "#c0392b" : "#9aa3ad" }));
+      stSvg.appendChild(el("text", { x: b < 0 ? x(b) - 6 : x(b) + 6, y: y + 20, "text-anchor": b < 0 ? "end" : "start" }, fmt(b) + (s.sig[i] ? "" : " (ns)")));
+    });
+    stSvg.appendChild(el("text", { x: (L + W - R) / 2, y: 196, "text-anchor": "middle", "class": "lbl" }, "Standardized association (0 = no link)"));
+    fill("st", { value: s.value, label: s.label, sub: s.sub, reading: s.reading, main: s.main, barsub: s.barsub, muted: false });
+  }
+  seg("st-seg", drawSt);
+  drawSt("disp");
+
+  /* 2 . Table 4: resources and Distressed -> Resilient vs. Reserved. */
+  var RS = {
+    opt: { name: "Optimism", main: 1.78, p: "&lt; .001", n: "674", soft: "1.75", firth: "1.78", pc: [1.70, 1.48, 1.96], sq: [2.40, 1.88, 3.13], sqn: "10,649", verdict: "Supported",
+      reading: "One standard deviation more optimism went with 1.78 times the odds of moving to Resilient versus Reserved.", muted: false },
+    se: { name: "Self-esteem", main: 1.62, p: "&lt; .001", n: "797", soft: "1.77", firth: "1.61", pc: [1.68, 1.47, 1.93], sq: [3.72, 2.62, 5.55], sqn: "12,232", verdict: "Supported",
+      reading: "One standard deviation more self-esteem went with 1.62 times the odds of moving to Resilient versus Reserved.", muted: false },
+    wm: { name: "Work meaning", main: 1.77, p: "&lt; .001", n: "323", soft: "1.63", firth: "1.76", pc: [1.64, 1.33, 2.02], sq: [1.68, 1.14, 2.63], sqn: "2,429", verdict: "Supported",
+      reading: "One standard deviation more meaning in work went with 1.77 times the odds of moving to Resilient versus Reserved. Work meaning was measured in 2023, so its timing differs from the moves it is compared with.", muted: false },
+    rel: { name: "Support at work", main: 1.34, p: ".012", n: "332", soft: "1.14 (<em>p</em> = .227)", firth: "1.33", pc: [1.17, 0.99, 1.36], sq: [1.64, 1.26, 2.15], sqn: "5,602", verdict: "Frame-sensitive",
+      reading: "The single support item went with 1.34 times the odds of moving to Resilient versus Reserved in the main estimate. The paper calls this path frame-sensitive: the main and sequence estimates were significant, but the soft-weighted and pseudo-class checks cross 1.", muted: true },
+    pc: { name: "PsyCap", main: 1.41, p: ".29", n: "44", soft: "2.51 (<em>p</em> = .030)", firth: "1.36 (<em>p</em> = .33)", pc: [2.05, 1.20, 5.19], sq: [1.61, 0.59, 4.14], sqn: "464", verdict: "Not supported",
+      reading: "Only 44 leavers had the 2019 PsyCap measure. The main estimate was in the expected direction but not significant, and the sequence model interval includes 1.", muted: true }
+  };
+  var rsSvg = document.getElementById("rs-chart");
+  function drawRs(k) {
+    var r = RS[k]; clear(rsSvg);
+    var L = 175, R = 24, W = 560, lo = Math.log(0.5), hi = Math.log(6);
+    var x = function (v) { return L + (W - L - R) * (Math.log(v) - lo) / (hi - lo); };
+    [0.5, 1, 2, 3, 5].forEach(function (t) {
+      rsSvg.appendChild(el("line", { x1: x(t), x2: x(t), y1: 16, y2: 170, "class": t === 1 ? "zero" : "grid" }));
+      rsSvg.appendChild(el("text", { x: x(t), y: 188, "text-anchor": "middle" }, String(t)));
+    });
+    var rows = [
+      { lab: "Main estimate", est: r.main, ci: null, col: "#c0392b" },
+      { lab: "Check: pseudo-class", est: r.pc[0], ci: [r.pc[1], r.pc[2]], col: "#5a6572" },
+      { lab: "Sequence model", est: r.sq[0], ci: [r.sq[1], r.sq[2]], col: "#5a6572" }
+    ];
+    rows.forEach(function (row, i) {
+      var y = 40 + i * 48;
+      rsSvg.appendChild(el("text", { x: 10, y: y + 5, "class": "lbl" }, row.lab));
+      if (row.ci) rsSvg.appendChild(el("line", { x1: x(row.ci[0]), x2: x(row.ci[1]), y1: y, y2: y, stroke: row.col, "stroke-width": 3, "stroke-linecap": "round" }));
+      rsSvg.appendChild(el("circle", { cx: x(row.est), cy: y, r: 6, fill: row.col }));
+      var t = row.est.toFixed(2) + (row.ci ? " [" + row.ci[0].toFixed(2) + ", " + row.ci[1].toFixed(2) + "]" : " (interval in Figure 7)");
+      rsSvg.appendChild(el("text", { x: 10, y: y + 22 }, t));
+    });
+    rsSvg.appendChild(el("text", { x: (L + W - R) / 2, y: 210, "text-anchor": "middle", "class": "lbl" }, "Odds ratio per SD, log scale (1 = no difference)"));
+    fill("rs", {
+      value: r.main.toFixed(2), label: r.name + ": odds ratio per SD, Resilient versus Reserved",
+      sub: "<em>p</em> " + r.p + "; <em>n</em> = " + r.n + " people leaving the Distressed pattern",
+      reading: r.reading, muted: r.muted,
+      main: "Paper&rsquo;s verdict: " + r.verdict + ".",
+      barsub: "Each resource was tested in its own model. The paper did not estimate how the resources vary together, and it fit no joint resource model.",
+      note: "Other checks in Table 4: soft-weighted odds ratio " + r.soft + "; Firth odds ratio " + r.firth + "; pseudo-class median " + r.pc[0].toFixed(2) + " [" + r.pc[1].toFixed(2) + ", " + r.pc[2].toFixed(2) + "]. The sequence model uses " + r.sqn + " people&rsquo;s full assignment sequences and a person-average resource, so its size is not comparable with the main estimate."
+    });
+  }
+  seg("rs-seg", drawRs);
+  drawRs("opt");
+
+  /* 3 . RI-CLPM cross-lags (Results, Hypothesis 5; Figure 8 Panel A). */
+  var SP = {
+    se: { res: "self-esteem", strain: "distress", loss: -0.14, gain: -0.08, n: "7,513", lr: "&lt; .001", value: "\u2212.14 vs. \u2212.08",
+      label: "Distress to next-year self-esteem, versus self-esteem to next-year distress",
+      reading: "When a person&rsquo;s distress rose above their usual level, their self-esteem the next year was lower by more than their distress fell after an equal rise in self-esteem.",
+      main: "The loss path was larger (test of equal paths: <em>p</em> &lt; .001).",
+      barsub: "A model that separates measurement error gave larger paths (\u2212.22 and \u2212.12) in the same order.", muted: false },
+    opt: { res: "optimism", strain: "negative mood", loss: -0.06, gain: -0.05, n: "7,470", lr: "= .335", value: "\u2212.06 vs. \u2212.05",
+      label: "Negative mood to next-year optimism, versus optimism to next-year negative mood",
+      reading: "Both paths were present: higher negative mood went with lower optimism the next year, and higher optimism went with lower negative mood the next year. The two were about the same size.",
+      main: "No asymmetry (test of equal paths: <em>p</em> = .335).",
+      barsub: "The paper treats the bootstrap asymmetry result for this pair as fragile.", muted: true }
+  };
+  var spSvg = document.getElementById("sp-chart");
+  function drawSp(k) {
+    var p = SP[k]; clear(spSvg);
+    var L = 230, R = 60, W = 560, hi = 0.16;
+    var x = function (v) { return L + (W - L - R) * v / hi; };
+    [0, 0.05, 0.1, 0.15].forEach(function (t) {
+      spSvg.appendChild(el("line", { x1: x(t), x2: x(t), y1: 18, y2: 140, "class": t === 0 ? "zero" : "grid" }));
+      spSvg.appendChild(el("text", { x: x(t), y: 158, "text-anchor": "middle" }, t === 0 ? "0" : fmt(t, 2)));
+    });
+    [{ lab: "Loss: " + p.strain + " \u2192 " + p.res, v: p.loss, col: "#c0392b" }, { lab: "Gain: " + p.res + " \u2192 " + p.strain, v: p.gain, col: "#2e6f9e" }].forEach(function (row, i) {
+      var y = 34 + i * 52;
+      spSvg.appendChild(el("text", { x: 10, y: y + 19, "class": "lbl" }, row.lab));
+      spSvg.appendChild(el("rect", { x: x(0), y: y, width: x(Math.abs(row.v)) - x(0), height: 28, fill: row.col }));
+      spSvg.appendChild(el("text", { x: x(Math.abs(row.v)) + 6, y: y + 19 }, fmt(row.v)));
+    });
+    spSvg.appendChild(el("text", { x: (L + W - R) / 2, y: 180, "text-anchor": "middle", "class": "lbl" }, "Size of the next-year path (both are negative)"));
+    fill("sp", { value: p.value, label: p.label, sub: "Random-intercept cross-lagged panel model, yearly 2017 to 2025, <em>n</em> = " + p.n + " people", reading: p.reading, main: p.main, barsub: p.barsub, muted: p.muted });
+  }
+  seg("sp-seg", drawSp);
+  drawSp("se");
+
+  /* Writers' block: copy buttons. */
+  Companion.copy(document.getElementById("copy-oneline"), function () { return document.getElementById("oneline").textContent; });
+  Companion.copy(document.getElementById("copy-cite"), function () { return document.getElementById("cite-text").textContent; });
+
+  /* 4 . Quit intent and exits are shown as published percentages in the HTML; no 'of 100' display (no interval ends in the paper). */
+})();
+</script>
 </body>
 </html>
